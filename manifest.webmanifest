@@ -1,0 +1,10 @@
+{
+  "name": "Guard the Lanterns",
+  "short_name": "Lanterns",
+  "description": "A free tower-defence game from Miftah Studios: keep the lanterns lit until dawn.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#08150f",
+  "theme_color": "#08150f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
